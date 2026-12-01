@@ -261,6 +261,14 @@ export function montarHtmlProposta(args: {
   <div style="margin-bottom:4px"><b style="color:#0E3D1A">7. DE ACORDO / ACEITE</b></div>
   <p style="margin:0 0 10px 0">Para aprovação, por favor, assine este documento e devolva-o por e-mail ou WhatsApp.</p>
 
+  <div style="font-size:11px;line-height:1.7;margin-bottom:8px">
+    <div><b>Pela Contratada:</b></div>
+    <div>BIO LOGUS AMBIENTAL LTDA – ME</div>
+    <div>CNPJ: 26.484.921/0001-60</div>
+    <div style="margin-top:6px;margin-bottom:2px;border:1.5px solid #0E3D1A;border-radius:4px;padding:5px 8px;width:60%;box-sizing:border-box;font-size:9px;line-height:1.45;color:#0E3D1A;background:#f3faf4"><div style="font-weight:800;letter-spacing:.3px">✔ ASSINADO ELETRONICAMENTE</div><div style="font-weight:700">BIO LOGUS AMBIENTAL LTDA – ME</div><div>CNPJ: 26.484.921/0001-60</div><div>Em ${dataBR} · Proposta nº ${numero} · SIGER PRO</div></div>
+    <div style="margin-top:4px;border-top:1px solid #111;width:60%;text-align:center;padding-top:4px">Assinatura</div>
+  </div>
+
   <div style="font-size:11px;line-height:1.9">
     <div><b>De acordo:</b></div>
     <div>Nome: ______________________________________________</div>
