@@ -201,7 +201,8 @@ function NovaPgrssSimples() {
         <div><b>Pela Contratada:</b></div>
         <div>${EMPRESA.nome}</div>
         <div>CNPJ: ${EMPRESA.cnpj}</div>
-        <div style="margin-top:22px;border-top:1px solid #111;width:90%;text-align:center;padding-top:4px">Assinatura</div>
+        <div style="margin-top:6px;margin-bottom:2px;border:1.5px solid #0E3D1A;border-radius:4px;padding:5px 8px;width:90%;box-sizing:border-box;font-size:9px;line-height:1.45;color:#0E3D1A;background:#f3faf4"><div style="font-weight:800;letter-spacing:.3px">✔ ASSINADO ELETRONICAMENTE</div><div style="font-weight:700">${EMPRESA.nome}</div><div>CNPJ: ${EMPRESA.cnpj}</div><div>Em ${dataBR} · Proposta nº ${numero} · SIGER PRO</div></div>
+        <div style="margin-top:4px;border-top:1px solid #111;width:90%;text-align:center;padding-top:4px">Assinatura</div>
       </td>
       <td style="width:50%;vertical-align:top;padding-left:10px;border-left:1px solid #e5e7eb">
         <div><b>De acordo (Contratante):</b></div>
